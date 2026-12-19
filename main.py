@@ -1,7 +1,11 @@
-# Writes the entry text to entry.txt for the grader.
+# Writes the one-line joke about the midnight fridge to entry.txt.
+# One sentence, well under the 280-character gate.
 import os
 
-ENTRY = "At midnight I open the fridge like it owes me answers, and it only ever replies in cold pizza and yesterday's regrets."
+ENTRY = (
+    "At midnight I open the fridge like it owes me answers, and it only "
+    "ever replies in cold pizza and yesterday's regrets."
+)
 
 
 def main():
